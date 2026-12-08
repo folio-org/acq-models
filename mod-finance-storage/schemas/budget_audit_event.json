@@ -38,6 +38,11 @@
       "description": "Snapshot of the budget prior to the edit. Populated only for Edit actions.",
       "type": "object",
       "javaType": "org.folio.rest.jaxrs.model.Budget"
+    },
+    "fundSnapshot": {
+      "description": "Full snapshot of the fund related to the budget",
+      "type": "object",
+      "javaType": "org.folio.rest.jaxrs.model.Fund"
     }
   },
   "additionalProperties": false

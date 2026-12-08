@@ -34,5 +34,24 @@
       "updatedDate": "2025-05-05T00:00:00.000+0000",
       "updatedByUserId": "28d1057c-d137-11e8-a8d5-f2801f1b9fd1"
     }
+  },
+  "fundSnapshot": {
+    "id": "172364c7-aaaa-10c2-b12c-e35ceccbfaf2",
+    "code": "HIST",
+    "description": "Tracking fund for the History department",
+    "externalAccountNo": "1121112569489",
+    "fundStatus": "Active",
+    "fundTypeId": "c93373df-e7ec-4d31-b200-719736610d89",
+    "ledgerId": "7ebd02c8-2bd4-40ae-b44d-0e76dc197633",
+    "name": "History",
+    "acqUnitIds": [
+      "1895e539-8dac-441e-b1f5-aab62b3fde60"
+    ],
+    "metadata": {
+      "createdDate": "2025-05-05T00:00:00.000+0000",
+      "createdByUserId": "28d1057c-d137-11e8-a8d5-f2801f1b9fd1",
+      "updatedDate": "2025-05-05T00:00:00.000+0000",
+      "updatedByUserId": "28d1057c-d137-11e8-a8d5-f2801f1b9fd1"
+    }
   }
 }
